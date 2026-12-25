@@ -151,8 +151,11 @@ src/main/java/com/shravani/ecommerce/
 └── service/
 
 database/
-├── ER-Diagram.md
-└── schema.sql
+├── er-diagram.png
+└── Relationship_Summary.md
+
+docs/
+├── API-Documentation.md
 ```
 
 ## Configuration
